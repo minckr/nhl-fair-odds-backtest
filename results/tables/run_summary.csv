@@ -1,0 +1,10 @@
+metric,value
+disagree_n_disagreements,252
+disagree_model_favorite_win_rate,0.4087301587301587
+disagree_market_favorite_win_rate,0.5912698412698413
+backtest_n_bets,814
+backtest_win_rate,0.3574938574938575
+backtest_total_staked,814.0
+backtest_total_pnl,-31.76188270215439
+backtest_roi_pct,-3.9019511919108587
+split_date,2023-12-01
